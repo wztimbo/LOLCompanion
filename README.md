@@ -1,2 +1,13 @@
-# LOLCompanion
-LOL Companion Windows 桌面版发行与更新
+# LOL Companion
+
+Windows 10 / 11 x64 对局协作助手发行页。
+
+**[下载最新正式版](https://github.com/wztimbo/LOLCompanion/releases/latest)** · 在 Assets 中选择以 `-Setup.exe` 结尾的文件。免安装版请完整解压 ZIP。
+
+1. 填写自己的 Qwen API Key，运行综合测试并确认 Windows 权限提示。
+2. 点击“开始观察”，进入英雄联盟对局。按 F8 打开或关闭面板。
+3. 更新前停止观察并保存设置。点击“检查更新”并确认，软件会下载、校验、安装并重启。若 0.4.1 及更早版本无法连接旧地址，请手动覆盖安装一次。
+
+模型测试使用合成图。观察期间，游戏截图、聊天、对局数据和已启用的人脸图像会发送到配置的模型服务，可能产生费用。用户数据保存在 `%LOCALAPPDATA%\LOLCompanion`。
+
+本仓库仅发布软件和签名更新文件。应用使用 Ed25519 验证更新清单，Windows 安装程序尚未进行 Authenticode 签名。本项目非 Riot Games 官方产品。
